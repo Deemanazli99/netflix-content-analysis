@@ -46,34 +46,34 @@ The analysis covers the following areas:
 
 ## Key Findings
 
-- #**Content Distribution:** Movies represent approximately 69% of the catalog, while TV Shows account for 31%.
+### - **Content Distribution:** Movies represent approximately 69% of the catalog, while TV Shows account for 31%.
   
   <img width="580" height="500" alt="__results___7_0" src="https://github.com/user-attachments/assets/31ec7f12-0868-4445-b9f2-d89cd09511f0" />
 
   <img width="403" height="389" alt="__results___7_1" src="https://github.com/user-attachments/assets/745a87ff-2681-42f5-805e-2ebfbc336383" />
   
 
-- #**Content Additions:** Netflix's content additions peaked in 2019, followed by 2020.
+### - **Content Additions:** Netflix's content additions peaked in 2019, followed by 2020.
   
 <img width="859" height="491" alt="__results___10_0" src="https://github.com/user-attachments/assets/8e9a2a5b-87d2-43ea-afd3-cab829041a1b" />
 
 
-- #**Geographical Distribution:** The United States is the largest content contributor, followed by India and the United Kingdom.
+### - **Geographical Distribution:** The United States is the largest content contributor, followed by India and the United Kingdom.
   
   <img width="656" height="435" alt="__results___14_0" src="https://github.com/user-attachments/assets/19cbc7db-7325-4d1d-94de-a10977614602" />
   
 
-- #**Genre Distribution:** Dramas and Comedies are the most common genres, followed by Documentaries.
+### - **Genre Distribution:** Dramas and Comedies are the most common genres, followed by Documentaries.
   
   <img width="999" height="547" alt="__results___17_0" src="https://github.com/user-attachments/assets/a59f8138-8c78-4e30-b46f-85f302e85001" />
   
 
-- #**Movie Duration:** Average movie duration shows a declining trend, decreasing from approximately 111 minutes in 2000 to 90 minutes in 2020.
+### - **Movie Duration:** Average movie duration shows a declining trend, decreasing from approximately 111 minutes in 2000 to 90 minutes in 2020.
   
   <img width="1005" height="470" alt="__results___20_0" src="https://github.com/user-attachments/assets/4b7feb38-91c2-4914-bdb1-94a6220a3729" />
   
 
-- #**Content Ratings:** TV-MA and TV-14 are the most frequent maturity ratings.
+### - **Content Ratings:** TV-MA and TV-14 are the most frequent maturity ratings.
   
   <img width="859" height="574" alt="__results___26_0" src="https://github.com/user-attachments/assets/91ee3683-e3ba-4da4-bb0f-079cbb55ba7b" />
 
